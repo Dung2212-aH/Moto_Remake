@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "tCAFEi3//CY=",
+  "success": true,
+  "projectFilePath": "D:\\ShowRoomDB\\Backend\\OrderService\\OrderService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TBC\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.26\\microsoft.windowsdesktop.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\TBC\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.26\\microsoft.netcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\TBC\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.26\\microsoft.aspnetcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\TBC\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.26\\microsoft.netcore.app.host.win-x64.8.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}
